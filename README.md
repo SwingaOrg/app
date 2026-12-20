@@ -2,6 +2,10 @@
 
 Community-powered sharing app. Borrow from neighbors, rent from local businesses.
 
+## About
+
+The original project is a very old vanilla React Native app. It has been repackaged for Expo, and libraries that were no longer supported have been replaced with newer equivalents. Aside from this, the project has been left as is.
+
 ## Getting started
 
 Install dependencies, copy `.env.example` to a local env file, and fill in the required values.
