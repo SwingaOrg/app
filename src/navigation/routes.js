@@ -1,0 +1,50 @@
+export const LAUNCHER = 'LAUNCHER'
+
+export const AUTHENTICATION_STACK = 'AUTHENTICATION_STACK'
+export const WELCOME = 'WELCOME'
+export const LOGIN = 'LOGIN'
+export const REGISTER = 'REGISTER'
+export const FACEBOOK_LOGIN = 'FACEBOOK_LOGIN'
+export const DEBUG_OPTIONS = 'DEBUG_OPTIONS'
+export const REPORT = 'REPORT'
+
+export const SESSION_STACK = 'SESSION_STACK'
+export const TABS = 'TABS'
+export const UNAVAILABLE = 'UNAVAILABLE'
+export const FACEBOOK_CONNECT = 'FACEBOOK_CONNECT'
+
+export const ACCOUNT_SETUP_STACK = 'ACCOUNT_STACK'
+export const ACCOUNT_SETUP = 'ACCOUNT_SETUP'
+
+export const HOME_STACK = 'HOME_STACK'
+export const NEARBY_ITEMS = 'NEARBY_ITEMS'
+export const SEARCH_NEARBY_ITEMS = 'SEARCH_NEARBY_ITEMS'
+export const FILTER_NEARBY_ITEMS = 'FILTER_NEARBY_ITEMS'
+export const COMPANY_ITEM = 'COMPANY_ITEM'
+export const COMPANY_ITEM_REQUEST = 'COMPANY_ITEM_REQUEST'
+export const CUSTOM_ITEM_REQUEST = 'CUSTOM_ITEM_REQUEST'
+export const ITEM_REQUEST = 'ITEM_REQUEST'
+
+export const ITEMS_STACK = 'ITEMS_STACK'
+export const ITEMS_TAB = 'ITEMS_TAB'
+
+export const PROFILE_STACK = 'PROFILE_STACK'
+export const PROFILE = 'PROFILE'
+export const PROFILE_IMAGE = 'PROFILE_IMAGE'
+export const EDIT_PROFILE = 'EDIT_PROFILE'
+export const LOANS = 'LOANS'
+export const ITEMS = 'ITEMS'
+export const GROUPS = 'GROUPS'
+export const CREATE_GROUP = 'CREATE_GROUP'
+export const SEARCH_ITEMS = 'SEARCH_ITEMS'
+export const CREATE_ITEM = 'CREATE_ITEM'
+
+export const MESSAGES_STACK = 'MESSAGES_STACK'
+export const MESSAGES = 'MESSAGES'
+export const CONVERSATION = 'CONVERSATION'
+
+export const HELP_STACK = 'HELP_STACK'
+export const HELP = 'HELP'
+
+export const DELETE_ACCOUNT = 'DELETE_ACCOUNT'
+export const COMPANY_PAGE = 'COMPANY_PAGE'
